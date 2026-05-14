@@ -1,0 +1,6 @@
+{
+  "name": "扫码识别确认系统",
+  "description": "通过外接扫码枪或键盘输入，自动验证条码关键字符并记录，支持导出Excel",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
